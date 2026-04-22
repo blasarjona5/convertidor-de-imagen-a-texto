@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Lector de Remitos</title>
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+<style>
+
+body{
+padding:40px;
+}
+
+img{
+max-width:400px;
+margin-top:10px;
+border:1px solid #ccc;
+}
+
+table{
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Lector de Remitos</h2>
+
+<input type="file" id="archivo">
+
+<br>
+
+<img id="imagenPrevisualizacion">
+
+<br><br>
+
+<button id="btnDetectar" class="btn btn-success">
+Leer remito
+</button>
+
+<hr>
+
+<h3>Productos</h3>
+
+<table class="table table-bordered" id="tablaProductos">
+
+<thead>
+<tr>
+<th>Codigo</th>
+<th>Descripcion</th>
+<th>Cantidad</th>
+</tr>
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+<button id="agregarFila" class="btn btn-secondary">
+Agregar fila
+</button>
+
+<button id="btnGuardarExcel" class="btn btn-primary">
+Guardar Excel
+</button>
+
+<hr>
+
+<h3>Texto OCR</h3>
+
+<pre id="textoDetectado"></pre>
+
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
